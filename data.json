@@ -1,0 +1,38 @@
+[
+{
+    "nome":"JavaScript",
+    "ano":1995,
+    "descricao":"O JS é a liguagem da web.",
+    "link":"https://developer.mozilla.org/pt-BR/docs/Web/JavaScript"
+},
+{
+    "nome":"Python",
+    "ano":1991,
+    "descricao":"O Python é a liguagem da ciencia de dados e da IA.",
+    "link":"https://docs.python.org/pt-br/3.14/"
+},
+{
+    "nome":"Java",
+    "ano":1995,
+    "descricao":"Java é uma linguagem de programação orientada a objetos e uma plataforma de computação.",
+    "link":"https://www.java.com/pt-BR/"
+},
+{
+    "nome":"C#",
+    "ano":2000,
+    "descricao":"C# é uma linguagem de programação moderna, orientada a objetos e de tipo seguro.",
+    "link":"https://learn.microsoft.com/pt-br/dotnet/csharp/"
+},
+{
+    "nome":"TypeScript",
+    "ano":2012,
+    "descricao":"TypeScript é um superconjunto de JavaScript que adiciona tipagem estática opcional.",
+    "link":"https://www.typescriptlang.org/docs/"
+},
+{
+    "nome":"PHP",
+    "ano":1995,
+    "descricao":"PHP é uma linguagem de script de uso geral popular, especialmente adequada para desenvolvimento web.",
+    "link":"https://www.php.net/manual/pt_BR/intro-whatis.php"
+}
+]
